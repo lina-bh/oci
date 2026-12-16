@@ -14,7 +14,7 @@ url = "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.
 url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/714326349"
 
 [[tools."pipx:oci-cli"]]
-version = "3.96.2"
+version = "3.99.0"
 backend = "pipx:oci-cli"
 specifiers = ["latest"]
 
