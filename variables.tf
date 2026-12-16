@@ -25,3 +25,7 @@ variable "node_tcp_out" {
 variable "node_udp_out" {
   type = set(number)
 }
+
+variable "kubernetes_version" {
+  type = string
+}

@@ -14,6 +14,16 @@ url = "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.
 url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/714326349"
 
 [[tools."pipx:oci-cli"]]
-version = "3.96.3"
+version = "3.96.2"
 backend = "pipx:oci-cli"
 specifiers = ["latest"]
+
+[[tools.python]]
+version = "3.15.2"
+backend = "core:python"
+specifiers = ["latest"]
+
+[tools.python."platforms.linux-x64"]
+checksum = "blake3:f203f374c3f514a752306fa8d22d683a7652e648361a76d8c9da3af0c70e33f1"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261110/cpython-3.15.2+20261110-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+provenance = "github-attestations"

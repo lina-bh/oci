@@ -1,41 +1,16 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "automergeType": "branch",
   "extends": [
     "config:recommended"
   ],
+  "ignoreTests": true,
   "packageRules": [
     {
+      "enabled": false,
       "matchDatasources": [
         "terraform-provider"
-      ],
-      "enabled": false
-    },
-    {
-      "matchPackageNames": [
-        "ghcr.io/external-secrets/charts/external-secrets",
-        "ghcr.io/prometheus-community/charts/kube-prometheus-stack"
-      ],
-      "matchUpdateTypes": [
-        "minor",
-        "patch"
-      ],
-      "automerge": true
-    },
-    {
-      "matchPackageNames": [
-        "fluxcd/flux2"
-      ],
-      "matchUpdateTypes": [
-        "patch"
-      ],
-      "automerge": true
+      ]
     }
-  ],
-  "flux": {
-    "managerFilePatterns": [
-      "/^k8s/.+\\.ya?ml$/"
-    ]
-  },
-  "automergeType": "branch",
-  "ignoreTests": true
+  ]
 }

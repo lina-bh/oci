@@ -8,3 +8,4 @@ file = [".env.local"]
 [tools]
 opentofu = "latest"
 "pipx:oci-cli" = "latest"
+python = "latest"

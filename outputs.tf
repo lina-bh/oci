@@ -7,14 +7,13 @@ output "compartment_id" {
 }
 
 output "node_pool_id" {
-  value = oci_containerengine_node_pool.vm_standard_a1_flex.id
+  value = [for np in oci_containerengine_node_pool.vm_standard_a1_flex : np.id]
 }
 
 output "node_id" {
-  value = {
-    for node in oci_containerengine_node_pool.vm_standard_a1_flex.nodes :
-    node.private_ip => node.id
-  }
+  value = merge([for np in oci_containerengine_node_pool.vm_standard_a1_flex : {
+    for node in np.nodes : node.private_ip => node.id
+  }]...)
 }
 
 output "terraform_user_id" {
